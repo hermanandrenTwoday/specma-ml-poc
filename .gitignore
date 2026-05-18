@@ -1,0 +1,19 @@
+# Ignore everything by default. This repo snapshot should only publish the
+# standalone reproducible forecast pipeline, not customer data or outputs.
+*
+
+!.gitignore
+!prod_pipeline/
+prod_pipeline/*
+!prod_pipeline/repro_pipeline/
+!prod_pipeline/repro_pipeline/**
+
+# Never include generated/cache files inside the allowed folder.
+prod_pipeline/repro_pipeline/**/__pycache__/
+prod_pipeline/repro_pipeline/**/*.pyc
+prod_pipeline/repro_pipeline/**/*.pyo
+prod_pipeline/repro_pipeline/**/*.log
+prod_pipeline/repro_pipeline/**/*.csv
+prod_pipeline/repro_pipeline/**/*.parquet
+prod_pipeline/repro_pipeline/**/*.pkl
+prod_pipeline/repro_pipeline/**/*.joblib
